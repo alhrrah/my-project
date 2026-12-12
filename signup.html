@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <title>إنشاء حساب</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap');
+
+:root {
+  --beige: #F7F3EB;
+  --surface: #FFFDF9;
+  --brown: #4A3525;
+  --green: #3E6B48;
+  --green-hover: #2E5236;
+  --border: #D9CEBE;
+  --heading-font: 'Amiri', serif;
+  --body-font: 'Tajawal', sans-serif;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--beige);
+  color: var(--brown);
+  font-family: var(--body-font);
+  direction: rtl;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+  color: var(--brown);
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+a:hover {
+  color: var(--brown);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 11px 14px;
+  font-family: var(--body-font);
+  font-size: 0.95rem;
+  color: var(--brown);
+  background-color: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--green);
+}
+
+button[type="submit"], .btn {
+  width: 100%;
+  padding: 12px;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background-color: var(--green);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+button[type="submit"]:hover, .btn:hover {
+  background-color: var(--green-hover);
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.auth-card h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+
+
+  </style>
+</head>
+<body>
+  
+      <h1>إنشاء حساب</h1>
+      <p class="subtitle">أهلاً بك، أدخل بياناتك للانضمام إلينا</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" name="name" placeholder="اكتب اسمك الكامل" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" placeholder="example@domain.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" minlength="8" required />
+        </div>
+
+        <button type="submit">إنشاء الحساب</button>
+      </form>
+
+      <p class="auth-footer">
+        لديك حساب بالفعل؟ <a href="signin.html">تسجيل الدخول</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
